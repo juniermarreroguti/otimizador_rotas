@@ -1,0 +1,29 @@
+# Arquivos de sessão e cache do RStudio / R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+
+# Variáveis de ambiente, senhas e tokens 
+.Renviron
+.env
+*.key
+*.pem
+credentials.json
+
+# Arquivos de sistema do Windows
+Thumbs.db
+Desktop.ini
+~$*
+
+# Saídas temporárias ou pesadas (caso use descomente)
+# data/raw/
+ *.csv
+ *.xlsx
+ *.rds
+  rsconnect/
+.Rproj.user
+.httr-oauth
+.DS_Store
+.quarto
