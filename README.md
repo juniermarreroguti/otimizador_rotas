@@ -1,4 +1,5 @@
-# RouteLab — Otimizador de Rotas Escolares 
+
+# RouteLab — Otimizador de Rotas 
 
 <p align="justify">
 
@@ -9,6 +10,8 @@ Aplicação interativa em R e Shiny (`Simulador_de_Rotas.R`) desenvolvida para s
 ## Demonstração 
 
 ▶ Assistir ao vídeo de demonstração (MP4)
+
+https://github.com/user-attachments/assets/79c5d0e1-e338-4092-ac5c-fd90170308c0
 
 ## Problema de negócio abordado
 
