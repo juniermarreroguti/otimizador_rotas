@@ -19,7 +19,7 @@ A ordenação de paragens por ordem de cadastro, sem critério espacial ou de ca
 
 ## Objetivo da solução
 
-Disponibilizar um painel comparativo que agrupe alunos por autocarro dentro de uma capacidade definida, reorganize a sequência de visitas de cada veículo e apresente o impacto em distância, ocupação e estimativa económica mensal.
+Disponibilizar um painel comparativo que agrupe alunos por ônibus dentro de uma capacidade definida, reorganize a sequência de visitas de cada veículo e apresente o impacto em distância, ocupação e estimativa económica mensal.
 
 ## Metodologia e abordagem analítica
 
